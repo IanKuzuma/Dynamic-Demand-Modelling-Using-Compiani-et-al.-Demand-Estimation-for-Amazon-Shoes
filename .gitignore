@@ -1,6 +1,6 @@
 # === Data (too large for git) ===
-data/images/                # Downloaded product images (~2GB)
-data/embeddings/            # Embedding .npy files (~500MB)
+data/images/
+data/embeddings/
 
 # === Keep results (small, presentation-ready) ===
 # data/results/ is tracked — figures and CSVs for presentation
