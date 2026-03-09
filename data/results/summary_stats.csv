@@ -1,0 +1,12 @@
+,0
+n_asins,6139
+n_periods,49
+n_obs,274476
+best_model,Logit + Sentence Transformer
+best_price_coef,-0.8982941008801413
+best_r2,0.29592859158975093
+best_delta_aic,55097.94311506045
+text_akaike_weight,1.0
+image_akaike_weight,0.0
+plain_same_subcat_rate,0.7839999999999998
+emb_same_subcat_rate,0.98

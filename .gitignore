@@ -1,0 +1,36 @@
+# === Data (too large for git) ===
+data/images/                # Downloaded product images (~2GB)
+data/embeddings/            # Embedding .npy files (~500MB)
+
+# === Keep results (small, presentation-ready) ===
+# data/results/ is tracked — figures and CSVs for presentation
+!data/results/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# === Environment ===
+.env
+*.env
+.venv/
+env/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# === IDE ===
+.vscode/
+.idea/
+*.code-workspace

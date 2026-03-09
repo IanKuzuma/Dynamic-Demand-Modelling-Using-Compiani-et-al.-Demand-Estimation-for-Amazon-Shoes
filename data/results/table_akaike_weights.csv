@@ -1,0 +1,7 @@
+Model,Data Type,Specific,Akaike Weight
+Logit + Sentence Transformer,Text,Descriptions (ST),1.0
+Logit + BoW,Text,Titles (BoW),0.0
+Logit + TF-IDF,Text,Titles (TF-IDF),0.0
+Logit + USE,Text,Descriptions (USE),0.0
+Logit + ResNet50,Images,Images (ResNet50),0.0
+Logit + InceptionV3,Images,Images (InceptionV3),0.0
